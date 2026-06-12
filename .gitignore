@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Never commit competition session data / cookies / scraped histories
+_cookie*.txt
+cookie*.txt
+*.cookie
+bot_stats.json
+match_index.json
+scraped_matches/
+losses/
+*_id2name*.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
