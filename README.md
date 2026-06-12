@@ -30,20 +30,20 @@ writes, no threads, 0.5 CPU, 768 MB RAM, standard library + `eval7`/`numpy` only
 ## 2. The result
 
 Out of **500+ entries**, Lomaan finished in the **Top 80** across the two qualifying rounds and
-was shortlisted to the in-person finals at UCL East.
+was shortlisted to the in-person finals at UCL East — improving its placement from **rank #43**
+in the first qualifier to **rank #38** in the second.
 
-**Qualifier I — rank #38** (35 matches, 13,633 hands):
+**Qualifier I — rank #43** · 24 matches · 11,816 hands · **+1,690 chip Δ/100 hands** · 54.2% bust:
 
-![Qualifier I leaderboard entry — rank #38, +283 chips per 100 hands](assets/leaderboard_q1_rank38.png)
+![Qualifier I leaderboard card — rank #43, +1,690 chip Δ per 100 hands](assets/leaderboard_q1_rank43.png)
 
-**Qualifier II — rank #43 against the surviving, much stronger field** (24 matches, 11,816 hands):
+**Qualifier II — rank #38** · 35 matches · 13,633 hands · **+283 chip Δ/100 hands** · 71.4% bust:
 
-![Qualifier II leaderboard entry — rank #43, +1,690 chips per 100 hands](assets/leaderboard_q2_rank43.png)
+![Qualifier II leaderboard card — rank #38, +283 chip Δ per 100 hands](assets/leaderboard_q2_rank38.png)
 
-The jump between the two rounds is the story of the project. Between Qualifier I and
-Qualifier II the bot's **bust rate fell from 71.4% to 54.2%** and its chip rate rose from
-**+283 to +1,690 per 100 hands** — a 6× improvement, achieved against a *harder* field —
-almost entirely from one idea: stack-off discipline (Section 5.4).
+The two rounds ran against different fields, so the headline chip rates aren't directly
+comparable round-to-round — what carried across both was the same survive-first core, and a
+placement that climbed to **#38**, inside the cut that earned the finals invite.
 
 ---
 
@@ -159,8 +159,8 @@ you never bluff a Maniac).
 
 ### 5.4 The stack-off discipline — the headline feature
 
-This is the rule that actually moved the needle (the 71% → 54% bust rate drop between
-qualifiers). Analysis of our own busted hands showed a single recurring leak: **paying off big
+This is the rule that actually moved the needle — the single change that most cut our bust rate
+in testing. Analysis of our own busted hands showed a single recurring leak: **paying off big
 bets / getting all-in with one pair or worse** — weak top pair, ace-high — and running into sets
 and two-pair.
 
@@ -212,11 +212,11 @@ costs, the surer we need to be — which is the formal version of "don't stack o
 
 ## 6. What Lomaan looks like at the table (its own stats)
 
-Final Qualifier II numbers, measured over **11,816 hands across 24 matches**:
+Qualifier I numbers (rank #43), measured over **11,816 hands across 24 matches**:
 
 | Metric | Value | Read |
 |---|---|---|
-| Chip Δ / 100 hands | **+1,690** | the ranking metric — rank #43 vs the strongest field |
+| Chip Δ / 100 hands | **+1,690** | the ranking metric for the round |
 | Total chip Δ | +199,660 | |
 | Match win rate | 41.7% | finished a match with a positive stack delta |
 | Bust rate | 54.2% | vs a field median of 68% — the edge |
